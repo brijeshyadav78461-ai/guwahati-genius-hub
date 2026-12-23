@@ -47,15 +47,9 @@ const Footer = () => (
             >
               <Phone className="h-4 w-4" /> 7099483837
             </a>
-            <a
-              href="tel:7099483837"
-              className="flex items-center gap-2 hover:text-background transition-colors"
-            >
-              <Phone className="h-4 w-4" /> 7099483837
-            </a>
             <div className="flex items-center gap-2">
-              <MapPin className="h-4 w-4 shrink-0" /> Mirza Chowk & VIP Airport,
-              Guwahati
+              <MapPin className="h-4 w-4 shrink-0" />
+              VIP Airport, Guwahati
             </div>
             <a
               href="mailto:info@aicicoaching.in"
